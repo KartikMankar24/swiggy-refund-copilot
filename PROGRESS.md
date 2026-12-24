@@ -1,0 +1,8 @@
+# Progress Log — Swiggy
+
+- **Phase 0 (Recon):** Completed (`2026-12-16`). Verified `Project\` boundary and approved folder structure.
+- **Phase 1 (Scaffold):** Completed (`2026-12-16`). Created skeleton, relative `pathlib` config loader, `.venv`, pinned `requirements.txt` (CPU-only PyTorch), observability logger, safety/workflow/eval harnesses, and `pytest` baseline.
+- **Phase 2 (Corpus):** Completed (`2026-12-21`). Verified **5/10** public statutory/regulatory docs (`120` chunks: `IN-DPDP-2023`, `RBI-TAT-2019`, `RBI-PPI-LIAB-2019`, `RBI-LIAB-2017`, `US-REGE-1005-11`). `IN-ECOM-RULES-2020` (404), `NPCI-UPI-CIRCULARS` (403), and JS-rendered `SWG-*` pages (0 static HTML chunks) honestly marked `UNVERIFIED` and excluded.
+- **Phase 3 (Retrieval + PII Layer):** Completed (`2026-12-21`). Shared verified core modules synced from `Razorpay`; built `120`-chunk BM25 + FAISS index (`384`-dim) in `.cache/index/`.
+- **Phase 4–6 (Swiggy Dual-Source Triage & Evals):** Completed (`2026-12-21`). Generated `200` seeded `SYNTHETIC` order refund tickets + `191` structured order/delivery logs (deterministic lookup, never embedded). Implemented `₹500` micro-refund threshold, serial-claimer fraud gate (`>3` claims/30d), and `SWIGGY_WALLET` vs `ORIGINAL_SOURCE` routing (`44` wallet / `48` source). `pytest`: **20/20 passed**. Ticket eval: **`0.0%` Unsafe Auto-Draft Rate** (`0/200`), `53.04ms` p50 latency, `threshold_sensitivity.png` saved.
+- **Phase 8 (Polish & Packaging):** Completed (`2026-12-21`). Populated `README.md`, `case_study.md`, and 3 resume bullets strictly from measured results. Verified boundary (`Assisto\` untouched).

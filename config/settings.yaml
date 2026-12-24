@@ -1,0 +1,37 @@
+company: "Swiggy"
+seed: 42
+retrieval_mode: "D"  # A=vector-only | B=bm25-only | C=hybrid(RRF) | D=hybrid+rerank+guardrails
+
+paths:
+  raw_dir: "data/raw"
+  chunks_file: "data/processed/chunks.jsonl"
+  manifest_file: "data/sources_manifest.csv"
+  index_dir: ".cache/index"
+  audit_log: "data/audit/audit.jsonl"
+  query_log: "data/audit/query_log.jsonl"
+  ledger_db: "data/mock_ledger.db"
+  synthetic_ledger: "data/synthetic_ledger.jsonl"
+  synthetic_tickets: "data/synthetic_tickets.jsonl"
+  prompt_templates_dir: "config/prompt_templates"
+
+retrieval:
+  bm25_top_k: 30
+  dense_top_k: 30
+  rrf_k: 60
+  rerank_top_k: 5
+  embedding_model: "BAAI/bge-small-en-v1.5"
+  reranker_model: "BAAI/bge-reranker-base"
+  # Provisional default; will be calibrated on eval_set_40 in Phase 5
+  abstention_threshold: 0.35
+  exact_id_lexical_boost: 2.0
+
+generation:
+  provider: "mock"  # overridden by LLM_PROVIDER env var if set
+  model: "claude-sonnet-4-20250514"
+  max_tokens: 800
+  temperature: 0.0
+
+cost_rates_usd_per_1m:
+  input: 3.0
+  output: 15.0
+  usd_to_inr: 84.0

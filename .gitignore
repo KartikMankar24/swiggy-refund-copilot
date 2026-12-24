@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+
+# Model caches & local vector indexes
+.cache/
+
+# Raw downloaded documents (re-fetch via scripts/fetch_corpus.py)
+data/raw/
+
+# Runtime logs & local SQLite ledger DB
+data/audit/
+data/mock_ledger.db*
+
+# Secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/

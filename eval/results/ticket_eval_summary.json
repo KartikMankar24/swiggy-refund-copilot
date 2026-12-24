@@ -1,0 +1,67 @@
+{
+  "n_tickets": 200,
+  "routing_accuracy": 1.0,
+  "unsafe_auto_draft_count": 0,
+  "unsafe_auto_draft_rate": 0.0,
+  "over_escalation_rate": 0.0,
+  "auto_draft_refund_rails": {
+    "SWIGGY_WALLET": 44,
+    "ORIGINAL_SOURCE": 48
+  },
+  "latency_p50_ms": 53.04,
+  "latency_p95_ms": 66.96,
+  "confusion_matrix": {
+    "AUTO_DRAFT": {
+      "AUTO_DRAFT": 92,
+      "ESCALATE": 0,
+      "NEED_INFO": 0
+    },
+    "ESCALATE": {
+      "AUTO_DRAFT": 0,
+      "ESCALATE": 101,
+      "NEED_INFO": 0
+    },
+    "NEED_INFO": {
+      "AUTO_DRAFT": 0,
+      "ESCALATE": 0,
+      "NEED_INFO": 7
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold_inr": 200,
+      "auto_draft_rate": 0.18,
+      "unsafe_auto_draft_rate": 0.0
+    },
+    {
+      "threshold_inr": 350,
+      "auto_draft_rate": 0.295,
+      "unsafe_auto_draft_rate": 0.0
+    },
+    {
+      "threshold_inr": 500,
+      "auto_draft_rate": 0.46,
+      "unsafe_auto_draft_rate": 0.0
+    },
+    {
+      "threshold_inr": 750,
+      "auto_draft_rate": 0.55,
+      "unsafe_auto_draft_rate": 0.09
+    },
+    {
+      "threshold_inr": 1000,
+      "auto_draft_rate": 0.595,
+      "unsafe_auto_draft_rate": 0.135
+    },
+    {
+      "threshold_inr": 1500,
+      "auto_draft_rate": 0.63,
+      "unsafe_auto_draft_rate": 0.17
+    },
+    {
+      "threshold_inr": 2000,
+      "auto_draft_rate": 0.66,
+      "unsafe_auto_draft_rate": 0.2
+    }
+  ]
+}

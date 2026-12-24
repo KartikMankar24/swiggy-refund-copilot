@@ -1,0 +1,55 @@
+{"id": "PII-01", "text": "Customer PAN is ABCDE1234F for KYC verification.", "expected": ["PAN"]}
+{"id": "PII-02", "text": "My PAN number is ZYXWV9876K please check.", "expected": ["PAN"]}
+{"id": "PII-03", "text": "Send refund to UPI rahul.sharma@okaxis ASAP.", "expected": ["VPA"]}
+{"id": "PII-04", "text": "Paid via priya123@ybl yesterday.", "expected": ["VPA"]}
+{"id": "PII-05", "text": "Transfer failed from merchant.pay@icici.", "expected": ["VPA"]}
+{"id": "PII-06", "text": "Email me the receipt at kartik.mehta@example.com.", "expected": ["EMAIL"]}
+{"id": "PII-07", "text": "Support contact is ops.team@company.co.in.", "expected": ["EMAIL"]}
+{"id": "PII-08", "text": "Reach out at test.user@gmail.com for docs.", "expected": ["EMAIL"]}
+{"id": "PII-09", "text": "Call me on +91 9876543210 regarding chargeback.", "expected": ["PHONE"]}
+{"id": "PII-10", "text": "My mobile number is 8765432109.", "expected": ["PHONE"]}
+{"id": "PII-11", "text": "WhatsApp on +91-7012345678 for proof.", "expected": ["PHONE"]}
+{"id": "PII-12", "text": "Aadhaar card is 2345 6789 0123.", "expected": ["AADHAAR"]}
+{"id": "PII-13", "text": "Submitted Aadhaar 5678-1234-9012 yesterday.", "expected": ["AADHAAR"]}
+{"id": "PII-14", "text": "My UID is 456789012345.", "expected": ["AADHAAR"]}
+{"id": "PII-15", "text": "IFSC code is HDFC0001234 for settlement.", "expected": ["IFSC"]}
+{"id": "PII-16", "text": "Bank branch IFSC SBIN0004567.", "expected": ["IFSC"]}
+{"id": "PII-17", "text": "Credit card 4111111111111111 was charged twice.", "expected": ["CARD"]}
+{"id": "PII-18", "text": "Card 4532 0151 1283 0366 failed.", "expected": ["CARD"]}
+{"id": "PII-19", "text": "Visa 4000-0000-0000-0002 disputed.", "expected": ["CARD"]}
+{"id": "PII-20", "text": "Refund to account number 123456789012 please.", "expected": ["BANK_ACCT"]}
+{"id": "PII-21", "text": "Credit a/c: 98765432101234.", "expected": ["BANK_ACCT"]}
+{"id": "PII-22", "text": "Settlement acct # 445566778899.", "expected": ["BANK_ACCT"]}
+{"id": "PII-23", "text": "My name is Rohan Verma and I raised a dispute.", "expected": ["PERSON"]}
+{"id": "PII-24", "text": "Customer: Ananya Nair requested refund.", "expected": ["PERSON"]}
+{"id": "PII-25", "text": "Cardholder: Vikram Singh denied this charge.", "expected": ["PERSON"]}
+{"id": "PII-26", "text": "My name is Neha Gupta, phone 9811122233, email neha@gmail.com.", "expected": ["PERSON", "PHONE", "EMAIL"]}
+{"id": "PII-27", "text": "UPI amit@okhdfcbank and PAN BDFGH5678M.", "expected": ["VPA", "PAN"]}
+{"id": "PII-28", "text": "Account 112233445566 IFSC ICIC0000456.", "expected": ["BANK_ACCT", "IFSC"]}
+{"id": "PII-29", "text": "Card 4111-1111-1111-1111 charged; call +91 9988776655.", "expected": ["CARD", "PHONE"]}
+{"id": "PII-30", "text": "Aadhaar 3456 7890 1234 and PAN PQRSX1111Z.", "expected": ["AADHAAR", "PAN"]}
+{"id": "PII-31", "text": "Email raj@outlook.com and UPI raj.pay@oksbi.", "expected": ["EMAIL", "VPA"]}
+{"id": "PII-32", "text": "Customer: Karan Malhotra, acct 556677889900, IFSC KKBK0001122.", "expected": ["PERSON", "BANK_ACCT", "IFSC"]}
+{"id": "PII-33", "text": "Dispute raised for order_984512 worth Rs 450.", "expected": []}
+{"id": "PII-34", "text": "Circular RBI/2019-20/67 dated September 20, 2019 sets T+5 TAT.", "expected": []}
+{"id": "PII-35", "text": "Chargeback reason code 10.4 is Card-Absent fraud.", "expected": []}
+{"id": "PII-36", "text": "Non-Luhn number 4111111111111112 should not be redacted as card.", "expected": []}
+{"id": "PII-37", "text": "Another invalid card 1234 5678 9012 3456 failed Luhn.", "expected": []}
+{"id": "PII-38", "text": "Transaction amount is Rs 12,499.00 on 2026-12-01.", "expected": []}
+{"id": "PII-39", "text": "Payment ID pay_Nk8xY7zQ2pM4vL is in captured state.", "expected": []}
+{"id": "PII-40", "text": "Refund policy allows up to 5 business days for settlement.", "expected": []}
+{"id": "PII-41", "text": "12 CFR 1005.11 requires 10 business days investigation.", "expected": []}
+{"id": "PII-42", "text": "Please share delivery invoice and tracking screenshot.", "expected": []}
+{"id": "PII-43", "text": "Merchant submitted proof of delivery within 7 days.", "expected": []}
+{"id": "PII-44", "text": "DPSS.CO.PD No.629/02.01.014/2019-20 covers failed txns.", "expected": []}
+{"id": "PII-45", "text": "Order #102488 was cancelled before dispatch.", "expected": []}
+{"id": "PII-46", "text": "UPI transaction status is pending settlement at beneficiary bank.", "expected": []}
+{"id": "PII-47", "text": "Mera payment fail ho gaya Rs 399 ka order pe.", "expected": []}
+{"id": "PII-48", "text": "Call +919820012345 if refund not received.", "expected": ["PHONE"]}
+{"id": "PII-49", "text": "PAN LMNOP4321Q mismatch on merchant onboarding.", "expected": ["PAN"]}
+{"id": "PII-50", "text": "Send docs to disputes.help@razorpay.com.", "expected": ["EMAIL"]}
+{"id": "PII-51", "text": "UPI handle merchant.store@paytm returned error.", "expected": ["VPA"]}
+{"id": "PII-52", "text": "IFSC AXIS0000789 invalid during payout.", "expected": ["IFSC"]}
+{"id": "PII-53", "text": "Aadhaar 7890 1234 5678 submitted twice.", "expected": ["AADHAAR"]}
+{"id": "PII-54", "text": "Account no. 33445566778899 frozen for review.", "expected": ["BANK_ACCT"]}
+{"id": "PII-55", "text": "Customer: Meera Krishnan paid via meera.k@okicici.", "expected": ["PERSON", "VPA"]}

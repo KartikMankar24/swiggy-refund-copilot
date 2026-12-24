@@ -1,0 +1,12 @@
+[project]
+name = "swiggy-dispute-copilot"
+version = "0.1.0"
+description = "Independent portfolio project: Dispute & Policy Compliance Copilot + HITL Triage Copilot (Swiggy tailoring)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

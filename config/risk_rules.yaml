@@ -1,0 +1,22 @@
+company: "Swiggy"
+auto_draft_max_amount_inr: 500
+high_risk_amount_inr: 2000
+min_retrieval_confidence: 0.50
+min_extraction_confidence: 0.70
+max_clarification_turns: 2
+frustration_escalation_threshold: 0.70
+require_log_match: true
+default_sla_hours:
+  P0: 2
+  P1: 8
+  P2: 24
+company_specific:
+  micro_refund_threshold_inr: 500
+  serial_claimer_30d_limit: 3
+  require_order_log_match: true
+  prefer_wallet_credit_under_inr: 250
+  high_risk_dispute_types:
+    - "serial_claim_abuse"
+    - "food_safety"
+    - "payment_debited_order_failed_high_value"
+    - "account_ban_appeal"
